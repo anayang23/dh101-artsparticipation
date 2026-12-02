@@ -3,3 +3,5 @@ P(ART)ial Access
 
 Template by https://html5up.net/massively
 Free licensed
+
+Libraries Used: Bootstrap Icons
