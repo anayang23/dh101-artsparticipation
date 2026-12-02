@@ -4747,3 +4747,7 @@ input, select, textarea {
 .text-center {
   text-align: center;
 }
+
+.hidden {
+	list-style-type: none;
+}

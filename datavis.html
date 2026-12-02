@@ -5,130 +5,377 @@
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
 <html>
-	<head>
-		<title>Data Visualization | P(ART)ial Access</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
-	</head>
-	<body class="is-preload">
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+<head>
+	<title>Data Visualization | P(ART)ial Access</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<link rel="stylesheet" href="assets/css/main.css" />
+	<noscript>
+		<link rel="stylesheet" href="assets/css/noscript.css" />
+	</noscript>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+</head>
 
-				<!-- Header -->
-					<header id="header">
-						<a href="index.html" class="logo">P<text style="color: lightskyblue">ART</text>ial Access</a>
-					</header>
+<body class="is-preload">
 
-				<!-- Nav -->
-					<nav id="nav">
-						<ul class="links">
-							<li><a href="index.html">P<text style="color: lightskyblue">ART</text>ial Access</a></li>
-							<li class="dropdown active">
-								<a href="data.html">Data Critique</a>
-								<ul class="dropdown-menu">
-									<li class="active"><a href="datavis.html">Data Visualization</a></li>
-									<li><a href="datamap.html">Map</a></li>
-									<li><a href="dataconclusion.html">Conclusion</a></li>
-								</ul>
-							</li>
-							<li><a href="sources.html">Sources</a></li>
-							<li><a href="about.html">About Us</a></li>
-						</ul>
-						</nav>
+	<!-- Wrapper -->
+	<div id="wrapper">
 
-				<!-- Main -->
-					<div id="main">
+		<!-- Header -->
+		<header id="header">
+			<a href="index.html" class="logo">P<text style="color: lightskyblue">ART</text>ial Access</a>
+		</header>
 
-						<section class="post">
-								<header class="major">
-									<h2>Data Visualization</h2>
-									<p>
-										What The Data Says and Means
-									</p>
-								</header>
-								<p>
-									[visualization introduction paragraph]
-								</p>
-								<hr />
+		<!-- Nav -->
+		<nav id="nav">
+			<ul class="links">
+				<li><a href="index.html">P<text style="color: lightskyblue">ART</text>ial Access</a></li>
+				<li class="dropdown active">
+					<a href="data.html">Data Critique</a>
+					<ul class="dropdown-menu">
+						<li><a href="data.html">Overview</a></li>
+						<li class="active"><a href="datavis.html">Data Visualization</a></li>
+						<li><a href="dataconclusion.html">Conclusion</a></li>
+					</ul>
+				</li>
+				<li><a href="sources.html">Sources</a></li>
+				<li><a href="about.html">About Us</a></li>
+			</ul>
+		</nav>
 
-								<h3>Family Income</h3>
-								<p>
-									[analysis of the data visualization] [add pictures as necessary]
-								</p>
-								<hr />
-								<h3>Education</h3>
-								<p>
-									[analysis of the data visualization] [add pictures as necessary]
-								</p>
-								<hr />
-								<h3>Gender</h3>
-								<p>
-									[analysis of the data visualization] [add pictures as necessary]
-								</p>
-								<hr />
-								<h3>Race &amp; Ethnic Background</h3>
-								<p>
-									[analysis of the data visualization] [add pictures as necessary]
-								</p>
-								
-							</section>
+		<!-- Main -->
+		<div id="main">
+
+			<section class="post">
+				<header class="major">
+					<h2>Data Visualization</h2>
+					<p>
+						What The Data Says and Means
+					</p>
+				</header>
+				<div class="image main"><img src="images/artpic10.jpg"
+						alt="Photo of John Singleton Copley's Watson and the Shark (1778)" /></div>
+
+				<h3>Family Income</h3>
+				<p>
+					Many studies focused on disparities in arts participation identify socioeconomic background as one
+					of the most important factors driving differences in engagement. The main finding of these studies
+					is that for people with lower income, costs are a large barrier to engaging with the arts. This
+					relationship applies across a number of fields. Lellock (2014) and Hammel & Hourigan (2023) argue
+					that students from low income families tend not to be able to afford extracurricular arts, which
+					tend to require fees, instrument costs, and transportation. Low-income households often see the
+					financial and time commitment of supporting their kids in these activities to be too burdensome.
+					Kirchberg (1998) finds that amongst the general population the cost of entry, like museum fees, are
+					most often seen by low income individuals as prohibitive. Lastly, a study by DiMaggio & Useem (1978)
+					argues that social class, tied closely to education, shapes the type of art individuals consume and
+					engage with. Wealthier, more highly educated people prefer high art (like museums, opera, symphony,
+					and ballet) that tends to be more expensive, time consuming, and exclusive artforms, while
+					consumption of cheaper and less time consuming artforms (like watching movies and listening to
+					music) is spread more evenly across classes.
+				</p>
+				<p>Our dataset, the 2017 Survey of Public Participation in the Arts (SPPA), collected yearly family
+					incomes of the different individuals interviewed through the variable, “HEFAMINC.” This variable
+					broke family incomes down into different income brackets ranging from $0-$4,999 to over $150,000.
+					Below is a map of the median income brackets from each state in our data set. It shows that the
+					lowest median income bracket is $35,000-$39,999 (in Mississippi, New Mexico, and West Virginia) and
+					that the highest median income bracket is $75,000-$99,999 (in Alaska, Maryland, New Jersey, and
+					Virginia). This map helps provide context for how state to state disparities in arts participation
+					could be a symptom of differences based on the median income bracket in the state.</p>
+
+				<div class="image main"><img src="images/charts/datavis03.png" alt="Map of the Median Family Income across the different United
+							States" />
+					<p class="text-center"><i>Figure 3: Map of the Median Family Income across the different United
+							States</i></p>
+				</div>
+
+				<p>When exploring the data and creating diagrams of our own, DiMaggio & Useem’s (1978) conclusion that
+					wealthier people tend to engage more with the high arts was consistent with our findings. Our bar
+					chart exploring the relationship between family income and art museum and gallery attendance shows
+					that increases in income correlate with a higher likelihood that a person has visited an art museum
+					or gallery in the last 12 months. Barring one large outlier in the $5,000–$7,499 income bracket this
+					trend is mostly accurate in this graph.</p>
+
+				<p>A similar trend is demonstrated in our graph exploring the relationship between family income and
+					live ballet performance attendance. It shows that overall as family income increases the likelihood
+					of live ballet performance also tends to increase. Admittedly, this graph is less conclusive in the
+					disparities between the income brackets under $40,000 a year. However, in the brackets above the
+					trend holds strong. </p>
+
+				<div class="image main"><img src="images/charts/datavis04.png" alt="Bar Chart of Family Income versus Art Museum and Gallery Engagement
+							in the United States" />
+					<p class="text-center"><i>Figure 4: Bar Chart of Family Income versus Art Museum and Gallery
+							Engagement in the US</i></p>
+				</div>
+
+				<div class="image main"><img src="images/charts/datavis05.png"
+						alt="Bar Chart of Live Ballet Performance Attendance by Family Income in the United States" />
+					<p class="text-center"><i>Figure 5: Bar Chart of Live Ballet Performance Attendance by Family Income
+							in the US</i></p>
+				</div>
+
+				<hr />
+				<h3>Education</h3>
+				<p>
+					Through a series of studies that investigated the factors that primarily influenced people’s
+					participation in the arts, education was identified as one of the most fundamental influences. A
+					handful of these studies didn’t immediately identify education as such; they initially went into the
+					studies focusing on other aspects, including income levels. The main finding of these studies was
+					that those with higher education were more likely to participate in the arts than those who have
+					received lower levels of education. Our dataset, the 2017 Survey of Public Participation in the Arts
+					(SPPA), collected the highest level of school completed or degree received through the variable,
+					“PEEDUCA.” The data collected inferred that most participants had either received a high school
+					grad-diploma or equivalent (19.8%), completed some college but did not receive a degree (12.1%),
+					received a bachelor’s degree (13.6%), or received a master’s degree (5.7%). Those with minimal
+					education (e.g., ranging from less than first grade to less than twelfth grade) or higher education
+					(e.g., received a professional school degree or doctorate degree) remained at lower percentage
+					levels—ranging from 0.2% to 2.3% of the survey respondents.
+				</p>
+				<p>When dissecting the data and creating a diagram of our own, the pattern of higher-educated
+					individuals participating in the arts more than those with lower levels of education was consistent
+					with what was described in previous studies. Our diagram of visual arts participation by education
+					exhibits a steady incline in participation as the education levels increase. For example, at the
+					highest education level of a graduate or profession degree, digital visual arts participation and
+					museum attendance reach both peak—with digital visual art at 27.2% and museum attendance at 49%.</p>
+				<p>
+					In Dimmagio and Useem’s study<sup><a href="https://www.jstor.org/stable/656694">1</a></sup>, they
+					argued that wealth and education level go hand-in-hand; the
+					higher the education level, the more wealth one is able to accrue. As a result, these highly
+					educated individuals are able to participate in the arts that are considered more expensive (e.g.,
+					museums, theater, opera, symphony, and ballet performances). Individuals with lower levels of
+					education—and coincidedly, lower incomes—are limited in their options and face obstacles that are a
+					result of the capitalistic structure of society, leading to participating in the arts at lower
+					rates. Additionally, in a separate study<sup><a
+							href="https://www.jstor.org/stable/44016696">2</a></sup>, the conductor, Aaron Reeves, came
+					to the conclusion that
+					education is the main driving force behind arts participation, rather than income, social class, or
+					social status. Zakaras and Lowell<sup><a
+							href="http://www.jstor.org/stable/10.7249/mg640wf.10">3</a></sup> provided insight into what
+					needs to be done to increase arts
+					participation and how education lies at the root of the cause. Placing importance on art
+					education—and education as a whole—allows for students to enrich their abilities, ultimately giving
+					them the skillsets they need in order to understand and consume art.
+				</p>
+				<p>It is important to note that our data is limited and doesn’t account for what specific types of
+					universities participants attended, as hobbies and extracurricular activities that surround the arts
+					may be mandatory in order for admission. </p>
+
+				<div class="image main"><img src="images/charts/datavis06.png"
+						alt="Bar Chart of Visual Arts Participation by Education Level in the United States, 2017" />
+					<p class="text-center"><i>Figure 6: Bar Chart of Visual Arts Participation by Education Level in the
+							United States, 2017</i></p>
+				</div>
+
+				<hr />
+				<h3>Gender</h3>
+				<p>
+					Gender is another demographic factor that contributes to differences in arts participation in the
+					United States. Previous research has found that women are generally more likely than men to
+					participate in various forms of artistic and cultural activities. However, these differences cannot
+					be explained by personal interests alone. Childhood experiences, social expectations, educational
+					opportunities, and geographic location may all influence how individuals develop their relationships
+					with the arts.
+				</p>
+				<p>
+					Using data from the 2008 Survey of Public Participation in the Arts (SPPA), Christin (2012) found
+					that women were more likely than men to participate in high-status artistic activities, such as
+					attending classical concerts, theater performances, and art museums.<sup><a
+							href="https://doi.org/10.1016/j.poetic.2012.07.003">4</a></sup> One of the main explanations
+					for this difference was childhood socialization. Girls are more likely to receive arts education
+					during childhood, which gives them a greater exposure to other artistic activities. Christian found
+					that differences in childhood arts education explain more than one-quarter of the gender gap.
+					Similarly, Schmutz et al. (2016) found that approximately 35% of girls participated in school art
+					activities, compared to 16% of boys.<sup><a
+							href="https://doi.org/10.1016/j.poetic.2016.04.003">5</a></sup> However, this gap varied
+					depending on the geographic location
+					and racial composition of schools.
+				</p>
+
+				<div class="image main"><img src="images/charts/datavis07.png"
+						alt="Heat Map and Treemap of Art Museum and Gallery Attendance by Gender and U.S. Region" />
+					<p class="text-center"><i>Figure 7: Heat Map and Treemapof Art Museum and Gallery Attendance by
+							Gender and U.S.
+							Region</i></p>
+				</div>
+
+				<p>Our analysis of the 2017 SPPA dataset reflects similar patterns. As shown in Figure 7, women reported
+					higher art museum and gallery attendance rates than men across all
+					four U.S. regions. The West had the highest attendance rates, with 32% of women and 27% of men,
+					while the South had lower rates of 23% and 20%, respectively. Interestingly, men in the West had
+					higher attendance rates than women in both the Midwest and South. These differences may be connected
+					to the availability of cultural institutions, transportation, socioeconomic opportunities, and
+					exposure to the arts. These findings demonstrate why gender should not be examined independently
+					from geographic location. However, additional research is needed to better understand the factors
+					contributing to these inequalities. </p>
+
+				<p>Although our findings are consistent with Bone et al (2020)<sup><a
+							href="https://doi.org/10.1186/s12889-021-11263-0">6</a></sup>, who found that women reported
+					higher
+					engagement across multiple categories of arts participation, museum attendance represents only one
+					form of engagement. Ateca-Amesoty and Castiglione (2023)<sup><a
+							href="https://doi.org/10.1007/s10824-022-09466-3">7</a></sup> emphasize that demographic
+					characteristics
+					can influence in-person and digital arts participation differently. Additionally, Oktariani (2026)
+					provides a contrasting perspective through a study conducted in Indonesia, where girl demonstrated a
+					greater emotional involvement with the arts, while boys reported higher participation in
+					school-based artistic activities. These findings suggest that gender differences may vary depending
+					on the type of activity and cultural environment.
+				</p>
+
+				<p>It is also important to acknowledge that our dataset represents sex through only two categories, male
+					and female, excluding different forms of gender identity. Furthermore, higher attendance rates don’t
+					necessarily indicate greater access to the arts. Our findings demonstrate an association between
+					gender and museum attendance, but they can’t fully explain the social or cultural factors behind
+					these differences. Overall, gender is one of several interconnected factors that shape arts
+					participation in the United States. </p>
 
 
-							<!-- Footer -->
-							<footer>
-								<div class="pagination">
-									<a href="data.html" class="previous">Prev</a>
-									<a href="data.html" class="page">1</a>
-									<a href="datavis.html" class="page active">2</a>
-									<a href="datamap.html" class="page">3</a>
-									<a href="dataconclusion.html" class="page">4</a>
-									<a href="datamap.html" class="next">Next</a>
-								</div>
-							</footer>
+				<hr />
+				<h3>Race &amp; Ethnic Background</h3>
+				<p>
+					Race and ethnicity play a big role in participation in the arts, and not as you would necessarily
+					think at first glance. Among the 2017 SPPA respondents 40.7 percent of White adults attended one in
+					the past year compared with 34.1 percent of Asian, 30 percent of Black and 28.8 percent of Hispanic
+					adults (National Endowment for the Arts and Burreau of the Census). When we only look at the overall
+					rates, we are missing where the gaps truly lie. Broken down by activity, race does not create one
+					gap. It creates a pattern that follows which art forms and institutions were built for whom.
+				</p>
 
-					</div>
+				<div class="image main"><img src="images/charts/datavis08.png"
+						alt="Bar Chart of Race versus Arts Participation Activities in the United States" />
+					<p class="text-center"><i>Figure 8: Bar Chart of Race versus Arts Participation Activities in the
+							United States</i></p>
+				</div>
 
-				<!-- Footer -->
-					<footer id="footer">
-						<section>
-							<h3>Digital Humanities 101 Final Project</h3>
-							<p>Created by Casey Bairley, William Berger, Celine Garcia, Karen Martinez, Sabrina Price, Aidan Ting, and Anastasia Yang</p>
-						</section>
-						<section class="split contact">
-							<section>
-								<h3>Social</h3>
-								<ul class="icons alt">
-									<li><a href="https://www.linkedin.com/in/caseybairley1/" class="bi bi-linkedin"><span class="label">Casey Bairley</span></a></li>
-									<li><a href="https://www.linkedin.com/in/williamtberger/" class="bi bi-linkedin"><span class="label">William Berger</span></a></li>
-									<li><a href="#" class="bi bi-linkedin"><span class="label">Celine Garcia</span></a></li>
-									<li><a href="https://www.linkedin.com/in/karen-martinez-8a648b293/" class="bi bi-linkedin"><span class="label">Karen Martinez</span></a></li>
-									<li><a href="https://www.linkedin.com/in/sabrina-price-711235370/" class="bi bi-linkedin"><span class="label">Sabrina Price</span></a></li>
-									<li><a href="https://www.linkedin.com/in/aidanting/" class="bi bi-linkedin"><span class="label">Aidan Ting</span></a></li>
-									<li><a href="https://www.linkedin.com/in/anastasiayang23/" class="bi bi-linkedin"><span class="label">Anastasia Yang</span></a></li>
-								</ul>
-							</section>
-						</section>
-					</footer>
+				<p>Figure 8 sorts arts participation into seven different categories where White adults primarily
+					lead. At the top are activities tied to formal or ticketed venues. 28.7 percent of White adults went
+					to craft fairs and visual arts festivals, about twice the rate of Black, Hispanic, and Asian adults.
+					The same proportions hold for musical stage plays and classical concerts. Art museums have a
+					different trend with White and Asian adults attending at about the same rate, while Black and
+					Hispanic adults trail with about 18 percent. Further down, the pattern flips. Black adults lead for
+					jazz at 13 percent versus 9 percent for White adults. Hispanic adults attend Latin, Spanish, or
+					salsa music more than four times the White rate at 13 percent versus 3 percent.</p>
 
-				<!-- Copyright -->
-					<div id="copyright">
-						<ul><li>&copy; Digital Humanities 101 Final Project</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
-					</div>
+				<p>
+					This exemplifies our central argument that low attendance does not mean less interest in art. If
+					that were the case the ratio of participation across race would be constant among all different
+					activities. Instead, we see that different groups lead at different rates that are rooted in their
+					own traditions. Working with the same 2017 SPPA, Ateca-Amestoy and Prieto-Rodrigez also found that
+					the link between demographics and participation heavily depends on the activity.
+				</p>
 
-			</div>
+				<p>Our sources point to three reasons. First being cost and access. Blume-Kohout et al. found that even
+					if adults want to attend they don’t. Factors such as time, cost, and trouble reaching venues cause
+					many adults to miss out on participation and DiMaggio and Ostrower found that Black and Hispanic
+					non-participants cited costs more often than White non-participants. The second is unequal returns
+					on education. Patterson shows that obtaining a college degree raises participation for every group
+					but White adults. He links this to White Americans’ historical control over deciding which art is
+					prestigious, and they mostly chose European ones. Lastly, representation within the art itself has
+					influence. Olivares and Piatak find that the Black and Latinx adults are most likely to visit
+					museums to connect with their heritage. </p>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+				<p>The data is limited by only counting a fixed list of activities, easily leaving out more casual or
+					recreational activities. The race categories are also broad, Hispanic covers many national origins
+					and mulitracial adults fall into “other”.
+				</p>
 
-	</body>
+				<p>Race does not close the door to every art form equally. It narrows access at expediency activities
+					and reverses or disappears where art grows out of a community's traditions.
+				</p>
+
+				<hr />
+				<h3>Citations</h3>
+				<p>
+				<ul class="hidden">
+					<li><sup>1</sup> <a
+							href="https://www.jstor.org/stable/656694">https://www.jstor.org/stable/656694</a>
+					</li>
+					<li><sup>2</sup> <a
+							href="https://www.jstor.org/stable/44016696">https://www.jstor.org/stable/44016696</a>
+					</li>
+					<li><sup>3</sup> <a
+							href="http://www.jstor.org/stable/10.7249/mg640wf.10">http://www.jstor.org/stable/10.7249/mg640wf.10</a>
+					</li>
+					<li><sup>4</sup> <a
+							href="https://doi.org/10.1016/j.poetic.2012.07.003">https://doi.org/10.1016/j.poetic.2012.07.003</a>
+					</li>
+					<li><sup>5</sup> <a
+							href="https://doi.org/10.1016/j.poetic.2016.04.003">https://doi.org/10.1016/j.poetic.2016.04.003</a>
+					</li>
+					<li><sup>6</sup> <a
+							href="https://doi.org/10.1186/s12889-021-11263-0">https://doi.org/10.1186/s12889-021-11263-0</a>
+					</li>
+					<li><sup>7</sup> <a
+							href="https://doi.org/10.1007/s10824-022-09466-3">https://doi.org/10.1007/s10824-022-09466-3</a>
+					</li>
+				</ul>
+				</p>
+
+			</section>
+
+
+			<!-- Footer -->
+			<footer>
+				<div class="pagination">
+					<a href="data.html" class="previous">Prev</a>
+					<a href="data.html" class="page">1</a>
+					<a href="datavis.html" class="page active">2</a>
+					<a href="dataconclusion.html" class="page">3</a>
+					<a href="dataconclusion.html" class="next">Next</a>
+				</div>
+			</footer>
+
+		</div>
+
+		<!-- Footer -->
+		<footer id="footer">
+			<section>
+				<h3>Digital Humanities 101 Final Project</h3>
+				<p>Created by Casey Bairley, William Berger, Celine Garcia, Karen Martinez, Sabrina Price, Aidan Ting,
+					and Anastasia Yang</p>
+			</section>
+			<section class="split contact">
+				<section>
+					<h3>Social</h3>
+					<ul class="icons alt">
+						<li><a href="https://www.linkedin.com/in/caseybairley1/" class="bi bi-linkedin"><span
+									class="label">Casey Bairley</span></a></li>
+						<li><a href="https://www.linkedin.com/in/williamtberger/" class="bi bi-linkedin"><span
+									class="label">William Berger</span></a></li>
+						<li><a href="https://www.linkedin.com/in/celine-garcia-627716453/" class="bi bi-linkedin"><span
+									class="label">Celine Garcia</span></a></li>
+						<li><a href="https://www.linkedin.com/in/karen-martinez-8a648b293/" class="bi bi-linkedin"><span
+									class="label">Karen Martinez</span></a></li>
+						<li><a href="https://www.linkedin.com/in/sabrina-price-711235370/" class="bi bi-linkedin"><span
+									class="label">Sabrina Price</span></a></li>
+						<li><a href="https://www.linkedin.com/in/aidanting/" class="bi bi-linkedin"><span
+									class="label">Aidan Ting</span></a></li>
+						<li><a href="https://www.linkedin.com/in/anastasiayang23/" class="bi bi-linkedin"><span
+									class="label">Anastasia Yang</span></a></li>
+					</ul>
+				</section>
+			</section>
+		</footer>
+
+		<!-- Copyright -->
+		<div id="copyright">
+			<ul>
+				<li>&copy; Digital Humanities 101 Final Project</li>
+				<li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
+			</ul>
+		</div>
+
+	</div>
+
+	<!-- Scripts -->
+	<script src="assets/js/jquery.min.js"></script>
+	<script src="assets/js/jquery.scrollex.min.js"></script>
+	<script src="assets/js/jquery.scrolly.min.js"></script>
+	<script src="assets/js/browser.min.js"></script>
+	<script src="assets/js/breakpoints.min.js"></script>
+	<script src="assets/js/util.js"></script>
+	<script src="assets/js/main.js"></script>
+
+</body>
+
 </html>
